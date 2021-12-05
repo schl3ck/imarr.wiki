@@ -20,5 +20,5 @@ Depending on the dataset variables you have to choose either a coordinate system
 
 -----
 
-Back to [Selection of the observatory, date and time](https://github.com/schl3ck/imarr/wiki/Selection-of-the-observatory,-date-and-time)
+Back to [Selection of the observatory, date and time](https://github.com/schl3ck/imarr/wiki/Selection-of-the-observatory,-date-and-time)  
 Continue to [Precise selection of the start and end of the flux rope](https://github.com/schl3ck/imarr/wiki/Precise-selection-of-the-start-and-end-of-the-flux-rope)
