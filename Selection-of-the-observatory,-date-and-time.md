@@ -1,4 +1,4 @@
-![Screenshot of the described page](https://github.com/schl3ck/imarr/raw/main/docs/1_observatorySelection.png)
+![Screenshot of the described page](https://github.com/schl3ck/imarr/raw/main/docs/observatorySelection.png)
 
 ### Observatory groups
 
