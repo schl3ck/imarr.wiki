@@ -17,3 +17,7 @@ On the right side of the page are three textboxes located. The start date, durat
 The accepted format for the start and end date is RFC 3339, specifically `YYYY-MM-DD[ hh[:mm[:ss]]]` where `YYYY` is the year, `MM` the month, `DD` the day, `hh` the hour in 24-hours format, `mm` the minutes and `ss` the seconds. The hours, minutes and seconds are optionally (denoted by `[]`). Instead of the `:` separating the time components also `.`, `-` and a space are accepted. Another format that is accepted is the Julian Day, but not the modified Julian Day.
 
 The accepted format for the duration input is `<number><unit>` where `<number>` is any positive integer and `<unit>` is one of `d` (days), `h` (hours), `m` (minutes) and `s` (seconds). Multiple combinations of them can be specified (e.g. `2d 12h`).
+
+-----
+
+Continue to [Selection of the datasets and their variables](https://github.com/schl3ck/imarr/wiki/Selection-of-the-datasets-and-their-variables)
