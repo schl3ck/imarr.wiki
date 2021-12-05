@@ -1,4 +1,4 @@
-![Screenshot of the described page](https://github.com/schl3ck/imarr/raw/main/docs/2_datasetSelection.png)
+![Screenshot of the described page](https://github.com/schl3ck/imarr/raw/main/docs/datasetSelection.png)
 
 ## Datasets
 
@@ -14,6 +14,6 @@ Below the button _Get Variables_ are the variable lists that are populated with 
 
 When you have selected all dataset variables that you need, then click on _Continue_. A window will open that asks you, in which data format the magnetic field is stored in.
 
-![Magnetic field format selection](https://github.com/schl3ck/imarr/raw/main/docs/4_magDirSelection.png)
+![Magnetic field format selection](https://github.com/schl3ck/imarr/raw/main/docs/magDirSelection.png)
 
 Depending on the dataset variables you have to choose either a coordinate system direction or `vector` or `total`. Here the notes from the dataset can come in handy too, as they may specify if each selected dataset variable contains only a single coordinate axis value (e.g. one variable contains the X-axis, another variable the Y-axis and a third variable the Z-axis) or a single dataset variable contains all three coordinates. Select `x`, `y` or `z` in the former case and `vector` in the latter case. `total` should be selected for a dataset variable that contains the absolute value of the magnetic field. The application takes an initial guess by testing the dataset variable names against multiple regular expressions.
