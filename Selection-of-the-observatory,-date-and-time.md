@@ -1,8 +1,12 @@
+![Screenshot of the described page](https://github.com/schl3ck/imarr/raw/main/docs/1_observatorySelection.png)
+
 ### Observatory groups
 
 On the first page you can select the observatory group in the left-most list. These are taken directly from [NASA's CDA system](https://cdaweb.gsfc.nasa.gov/index.html/) (coordinated data analysis system). Select a group by clicking on it.
 
 Upon selecting a group the list in the center is populated with the observatories that are included in the group. You have to select an observatory from this list to continue to the next page.
+
+Below the observatory group list is a button _Reload_ to reload the list of observatory groups from CDAS, otherwise they will be loaded from cache all the time.
 
 ### Date and time
 
