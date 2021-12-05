@@ -1,5 +1,3 @@
-# Selection of the observatory, date and time
-
 ### Observatory groups
 
 On the first page you can select the observatory group in the left-most list. These are taken directly from [NASA's CDA system](https://cdaweb.gsfc.nasa.gov/index.html/) (coordinated data analysis system). Select a group by clicking on it.
