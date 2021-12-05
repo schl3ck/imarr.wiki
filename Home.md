@@ -9,3 +9,7 @@ In this Wiki you find a short description of each page of the program as well as
 ### Menu Bar
 
 The program uses sessions to store the entered information in memory and can also be saved to disk and loaded again. This is done via the menu bar at the top. Another entry in the menu bar can be used to navigate between the pages. Not all pages might be available depending on the information stored in the session.
+
+### Adding new models to the application
+
+The models use an API that enables the application to be extended with new reconstruction models without the need to modify any application specific files. The included [Dummy Model](https://github.com/schl3ck/imarr/wiki/Running-the-selected-models-and-their-description#dummy-model) outlines this API.
