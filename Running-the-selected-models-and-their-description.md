@@ -36,7 +36,7 @@ Upon _starting_ the Export Data model, it will ask where the file should be save
 
 ## Dummy Model
 
-This model is hidden in the application. It is included to outline and document the model API that is used by the application. If you want to create a new model or modify an existing one, you can refer to this model.
+This model is hidden in the application. It is included to outline and document the model API that is used by the application. If you want to create a new model or modify an existing one, you can refer to this model. All models live in their own folder in [`src/models`](https://github.com/schl3ck/imarr/tree/main/src/models).
 
 ----
 
