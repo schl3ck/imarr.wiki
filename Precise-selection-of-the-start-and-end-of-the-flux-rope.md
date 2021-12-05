@@ -15,3 +15,8 @@ To the right of the plot some information will be displayed upon interacting wit
 Upon hovering with the mouse cursor over the plot a vertical, red dashed line is shown under the cursor to aid in the selection process. The boundaries are marked with vertical blue lines. To select the start and end times of the flux rope, simply click respectively with your left and right mouse button into the plot. The program automatically swaps the start and end position if they are in the wrong order (start time after end time). You can use the zoom feature from matplotlib to select the boundaries very precise. If you happen to click with the wrong mouse button, you can use the _Undo_ and _Redo_ button placed to the right of the plot, or press `Ctrl+Z` and `Ctrl+Y` respectively.
 
 If you have enabled either the zoom or pan mode in the matplotlib toolbar, then the selection is disabled to prevent picking up the wrong positions.
+
+-----
+
+Back to [Selection of the datasets and their variables](https://github.com/schl3ck/imarr/wiki/Selection-of-the-datasets-and-their-variables)  
+Continue to [Selection of the models to execute](https://github.com/schl3ck/imarr/wiki/Selection-of-the-models-to-execute)
